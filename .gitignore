@@ -1,0 +1,33 @@
+bin/
+obj/
+
+.env
+# Visual Studio / .NET user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build and test output
+TestResults/
+coverage/
+.coverage
+*.coverage
+publish/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local environment and secret overrides
+.env.*
+!.env.example
+appsettings.Local.json
+secrets*.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db

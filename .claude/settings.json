@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./**/appsettings.json)",
+      "Read(./**/appsettings.*.json)",
+      "Edit(./**/appsettings.json)",
+      "Edit(./**/appsettings.*.json)"
+    ]
+  }
+}
